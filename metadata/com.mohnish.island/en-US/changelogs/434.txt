@@ -1,0 +1,1 @@
+Smoother Apple-like springs for expand and collapse, swipe-drag shake fixed, compact notification cards, pure black island option, call timer starts when the other side answers, and a Check for update option in Help.
