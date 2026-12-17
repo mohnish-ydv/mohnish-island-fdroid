@@ -1,0 +1,1 @@
+Clean notification cards, Dynamic Island style: no visible buttons by default. Swipe down (or chevron) for the full message in the island. Long-press reveals Reply, Mark as read, Mute and other actions as glassy pills with a staggered spring animation. Installs over v4.2.24, data kept.
