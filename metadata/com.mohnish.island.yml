@@ -47,6 +47,8 @@ Description: |-
   PERMISSIONS, IN SIMPLE WORDS
   The island only works if it can see what is happening on your phone and draw the pill over other apps: display over other apps (draws the pill), notification access (notifications, music, calls and navigation in the island), accessibility service (detects torch/recording state, taps recorder controls, keeps the pill alive), Bluetooth (connect/disconnect alerts), and optionally modify system settings (hides the phone's banner so only the island shows).
 
+  New in v4.2.40, honestly: CAMERA is used only by the built-in QR/document scanner while you scan. RECEIVE_SMS powers the optional "Read SMS for OTP" toggle for the OTP pill; the app has no INTERNET permission, so codes never leave your phone. SET_ALARM is for timers.
+
   Shizuku is optional and recommended for a few things Android does not let normal apps do, such as hiding phone banners permanently, silent-mode and brightness overrides, and call hold. Everything else works without it, and the app tells you honestly when a control is unavailable instead of showing a dead button.
 
   REQUIREMENTS
@@ -59,5 +61,5 @@ Repo: https://github.com/mohnish-ydv/mohnish-island.git
 
 AutoUpdateMode: None
 UpdateCheckMode: None
-CurrentVersion: 4.2.25
-CurrentVersionCode: 437
+CurrentVersion: 4.2.40
+CurrentVersionCode: 452
